@@ -1,0 +1,6 @@
+{
+  "name": "Ben 10: Omnitrix Dawn",
+  "description": "An open-world 3D mobile and web story game retelling the night 10-year-old Ben discovers the Omnitrix, featuring all 10 original aliens, cinematic cutscenes, and custom 3D animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

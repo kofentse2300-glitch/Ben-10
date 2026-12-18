@@ -1,0 +1,17 @@
+{
+  "name": "Ben 10: Omnitrix Dawn",
+  "short_name": "Ben 10",
+  "description": "Open-world 3D Ben 10 story game with all 10 original classic aliens.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0b1116",
+  "theme_color": "#0d1510",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Ccircle cx='64' cy='64' r='62' fill='%23101712' stroke='%239fb0a5' stroke-width='4'/%3E%3Ccircle cx='64' cy='64' r='48' fill='%237cff1a'/%3E%3Cpolygon points='16,24 60,64 16,104' fill='%230b100c'/%3E%3Cpolygon points='112,24 68,64 112,104' fill='%230b100c'/%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
